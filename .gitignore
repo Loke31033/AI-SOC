@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Data & models
+data/processed_logs/*.csv
+data/processed_logs/*.json
+data/models_saved/*.pkl
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store

@@ -1,0 +1,97 @@
+================================================================================
+SECURITY INCIDENT CORRELATION REPORT
+================================================================================
+
+Total Incidents Detected: 23
+Critical: 6
+Suspicious: 17
+
+================================================================================
+
+TOP 5 HIGHEST RISK INCIDENTS:
+--------------------------------------------------------------------------------
+
+INCIDENT: INC-000001
+Pattern: Privilege Escalation Chain (T1548)
+Severity: Critical | Risk Score: 90/100
+
+User: contractor05
+Timeline: 2026-01-23 13:00:40.081589 to 2026-01-23 13:35:40.081589
+Duration: 35 minutes
+Event Count: 3
+
+Description:
+User gains elevated privileges
+
+Recommended Response:
+Revoke elevated privileges, review audit logs, interview user
+
+--------------------------------------------------------------------------------
+
+INCIDENT: INC-000002
+Pattern: Credential Stuffing Attack (T1110.004)
+Severity: Critical | Risk Score: 87/100
+
+User: user068
+Timeline: 2026-01-30 09:52:04.081589 to 2026-01-30 09:55:40.081589
+Duration: 4 minutes
+Event Count: 3
+
+Description:
+Multiple failed logins followed by success
+
+Recommended Response:
+Force password reset, enable MFA, investigate account activity
+
+--------------------------------------------------------------------------------
+
+INCIDENT: INC-000003
+Pattern: Privilege Escalation Chain (T1548)
+Severity: Critical | Risk Score: 86/100
+
+User: contractor01
+Timeline: 2026-01-22 10:00:40.081589 to 2026-01-22 10:35:40.081589
+Duration: 35 minutes
+Event Count: 3
+
+Description:
+User gains elevated privileges
+
+Recommended Response:
+Revoke elevated privileges, review audit logs, interview user
+
+--------------------------------------------------------------------------------
+
+INCIDENT: INC-000004
+Pattern: Insider Threat Activity (Various)
+Severity: Suspicious | Risk Score: 85/100
+
+User: contractor02
+Timeline: 2026-01-30 00:33:40.081589 to 2026-01-30 00:39:40.081589
+Duration: 6 minutes
+Event Count: 2
+
+Description:
+Unusual access to sensitive files outside business hours
+
+Recommended Response:
+Review file access logs, interview user, check for data staging
+
+--------------------------------------------------------------------------------
+
+INCIDENT: INC-000005
+Pattern: Insider Threat Activity (Various)
+Severity: Suspicious | Risk Score: 85/100
+
+User: contractor02
+Timeline: 2026-01-30 00:31:40.081589 to 2026-01-30 00:33:40.081589
+Duration: 2 minutes
+Event Count: 2
+
+Description:
+Unusual access to sensitive files outside business hours
+
+Recommended Response:
+Review file access logs, interview user, check for data staging
+
+--------------------------------------------------------------------------------
